@@ -80,24 +80,6 @@ El modelo identificó que las variables más importantes para predecir churn son
 2. **Avg_Utilization_Ratio** - Baja utilización de crédito correlaciona con abandono
 3. **Months_Inactive_12_mon** - Inactividad es un fuerte predictor de churn
 4. **Contacts_Count_12_mon** - Alto número de contactos puede indicar insatisfacción
-
-## 🚀 Cómo Usar
-
-### Prerrequisitos
-```bash
-pip install pandas numpy scikit-learn matplotlib seaborn
-```
-
-### Ejecutar el Modelo
-```python
-# Clonar repositorio
-git clone https://github.com/nicolasplacios/churn-prediction-logistic-regression.git
-
-# Navegar al directorio
-cd churn-prediction-logistic-regression
-
-# Ejecutar script
-python churn_model.py
 ```
 
 ## 📂 Estructura del Proyecto
@@ -134,40 +116,8 @@ Este modelo puede ser utilizado por instituciones financieras para:
 Estudiante de Ingeniería Industrial | Universidad de Lima  
 Especialización en Supply Chain & Data Analytics
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](TU-LINKEDIN-AQUI)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/nicolas-palacios-aguinaga-69b6b5238)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nicolasplacios)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:TU-EMAIL)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nicolaspalaciosaguinaga@gmail.com)
 
----
 
-⭐ Si este proyecto te resultó útil, considera darle una estrella en GitHub
-```
-
----
-
-4. **Click "Commit changes"** (botón verde arriba derecha)
-
----
-
-## PASO 3: SUBIR TUS ARCHIVOS (ESTA SEMANA)
-
-**Cuando tengas tiempo, sube:**
-
-1. **Tu código Python** (`churn_model.py` o `logistica_binaria.py`)
-2. **Screenshots de tus gráficos:**
-   - `confusion_matrix.png`
-   - `roc_curve.png`
-3. **(Opcional)** El dataset si no tiene restricciones
-
-**Cómo subir archivos:**
-- Click en "Add file" → "Upload files"
-- Arrastra tus archivos
-- Click "Commit changes"
-
----
-
-## PASO 4: COPIAR EL LINK PARA LINKEDIN
-
-Tu link será:
-```
-https://github.com/nicolasplacios/churn-prediction-logistic-regression
