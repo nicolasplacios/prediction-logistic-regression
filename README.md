@@ -83,7 +83,6 @@ El modelo identificó que las variables más importantes para predecir churn son
 ```
 
 ## 📂 Estructura del Proyecto
-```
 prediction-logistic-regression/
 │
 ├── README.md                    ← Ya lo tienes
