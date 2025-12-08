@@ -102,14 +102,12 @@ python churn_model.py
 
 ## 📂 Estructura del Proyecto
 ```
-churn-prediction-logistic-regression/
+prediction-logistic-regression/
 │
-├── README.md
-├── churn_model.py          # Código principal
-├── BankChurners.csv        # Dataset (si es público)
-└── images/
-    ├── confusion_matrix.png
-    └── roc_curve.png
+├── README.md                    
+├── logistica_binaria.ipynb        #código
+├── matriz de confusión.png        #matrixconfusión  
+├── Curva ROC.png                  #curvaroc
 ```
 
 ## 🎓 Aplicaciones Prácticas
