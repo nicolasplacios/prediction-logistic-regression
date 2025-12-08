@@ -86,10 +86,11 @@ El modelo identificó que las variables más importantes para predecir churn son
 ```
 prediction-logistic-regression/
 │
-├── README.md                    
-├── logistica_binaria.ipynb        #código
-├── matriz de confusión.png        #matrixconfusión  
-├── Curva ROC.png                  #curvaroc
+├── README.md                    ← Ya lo tienes
+├── logistica_binaria.py         ← SUBE ESTO
+├── confusion_matrix.png         ← SUBE ESTO
+├── roc_curve.png               ← SUBE ESTO
+└── BankChurners.csv            ← (Opcional)
 ```
 
 ## 🎓 Aplicaciones Prácticas
