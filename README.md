@@ -86,7 +86,7 @@ El modelo identificó que las variables más importantes para predecir churn son
 prediction-logistic-regression/
 │
 ├── README.md                    
-├── logistica_binaria.py         
+├── logistica_binaria.ipynb         
 ├── matriz de confusión.png        
 ├── curva ROC.png               
 ```
